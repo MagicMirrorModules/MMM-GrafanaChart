@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "default": "invalid",
+      "description": "Complete Grafana embed URL"
+    },
+    "protocol": {
+      "type": "string",
+      "enum": ["http", "https"],
+      "default": "http",
+      "description": "Protocol used by the legacy assembled URL"
+    },
+    "host": {
+      "type": "string",
+      "description": "Grafana hostname or IP used by the legacy assembled URL"
+    },
+    "port": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 65535,
+      "description": "Grafana port used by the legacy assembled URL"
+    },
+    "version": {
+      "type": ["integer", "string"],
+      "enum": [0, 6, "6"],
+      "default": 0,
+      "description": "Grafana major version used by the legacy assembled URL"
+    },
+    "id": {
+      "type": "string",
+      "description": "Grafana dashboard UID for Grafana 6+"
+    },
+    "dashboardname": {
+      "type": "string",
+      "description": "Grafana dashboard name used by the legacy assembled URL"
+    },
+    "orgId": {
+      "type": ["integer", "string"],
+      "minimum": 1,
+      "description": "Grafana organization ID used by the legacy assembled URL"
+    },
+    "panelId": {
+      "type": ["integer", "string"],
+      "description": "Grafana panel ID used by the legacy assembled URL"
+    },
+    "from": {
+      "type": "string",
+      "description": "Optional Grafana absolute or relative start time"
+    },
+    "to": {
+      "type": "string",
+      "description": "Optional Grafana absolute or relative end time"
+    },
+    "width": {
+      "type": "string",
+      "default": "100%",
+      "description": "Iframe width as a CSS size"
+    },
+    "height": {
+      "type": "string",
+      "default": "100%",
+      "description": "Iframe height as a CSS size"
+    },
+    "scrolling": {
+      "type": "string",
+      "enum": ["yes", "no", "auto"],
+      "default": "no",
+      "description": "Iframe scrolling behavior"
+    },
+    "refreshInterval": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 900,
+      "description": "Iframe refresh interval in seconds"
+    }
+  }
+}
