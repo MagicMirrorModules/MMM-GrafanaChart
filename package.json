@@ -1,0 +1,26 @@
+{
+  "name": "mmm-grafanachart",
+  "version": "1.0.0",
+  "description": "A MagicMirror² module to display Grafana charts in an iframe.",
+  "keywords": [
+    "MagicMirror",
+    "grafana",
+    "chart"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MagicMirrorModules/MMM-GrafanaChart.git"
+  },
+  "homepage": "https://github.com/MagicMirrorModules/MMM-GrafanaChart#readme",
+  "bugs": {
+    "url": "https://github.com/MagicMirrorModules/MMM-GrafanaChart/issues"
+  },
+  "license": "MIT",
+  "author": "Sven Sommer",
+  "type": "commonjs",
+  "main": "MMM-GrafanaChart.js",
+  "scripts": {
+    "lint": "npx xo",
+    "test": "npm run lint"
+  }
+}
